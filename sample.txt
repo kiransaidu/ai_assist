@@ -3,3 +3,6 @@ Initial file
 if (string.IsNullOrWhiteSpace(input)) {
     throw new ArgumentException("Input cannot be null or empty", nameof(input));
 }
+if (input == null || input.isEmpty()) {
+    throw new IllegalArgumentException("Input cannot be null or empty");
+}
