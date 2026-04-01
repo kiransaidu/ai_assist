@@ -1,1 +1,5 @@
 Initial file
+
+if (string.IsNullOrWhiteSpace(input)) {
+    throw new ArgumentException("Input cannot be null or empty", nameof(input));
+}
